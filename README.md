@@ -6,9 +6,6 @@ I'm a first-year Electrical Engineering student at the Lebanese American Univers
 
 My interests lie specifically in power systems and power electronics, two fields I look forward to exploring further throughout my studies.
 
-### Projects
-
-[ESP32 Solar Tracker](https://github.com/mario-khazenmerhej/Solar-Tracker) — A single-axis solar tracking system designed to reduce energy losses caused by fixed panel positioning.
 
 ---
 
