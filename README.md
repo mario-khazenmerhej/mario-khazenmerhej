@@ -7,6 +7,7 @@ I'm a first-year Electrical Engineering student at the Lebanese American Univers
 My interests lie specifically in power systems and power electronics, two fields I look forward to exploring further throughout my studies.
 
 
+
 ---
 
 I'm looking for a **Summer 2027 engineering internship in Lebanon**. [Connect with me on LinkedIn](https://www.linkedin.com/in/mario-khazen-merhej)
