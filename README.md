@@ -1,6 +1,6 @@
 # Hi, I'm Mario 👋
 
-I'm a first-year Electrical Engineering student at the Lebanese American University. I've always been curious about emerging technologies, particularly artificial intelligence and its applications in everyday life.
+I'm a first year Electrical Engineering student at the Lebanese American University. I've always been curious about emerging technologies, particularly artificial intelligence and its applications in everyday life.
 
 ## What I'm exploring
 
